@@ -1,3 +1,9 @@
+Sumber referensi
+
+[Cara installasi](https://www.simplified.guide/ssh/auto-block-failed-attempts)
+
+[Monitoring ](https://blog.swmansion.com/limiting-failed-ssh-login-attempts-with-fail2ban-7da15a2313b)
+
 1. Install aplikasi fail2band
 ```
 sudo apt update && sudo apt install --assume-yes fail2ban
