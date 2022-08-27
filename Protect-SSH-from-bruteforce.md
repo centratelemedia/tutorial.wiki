@@ -11,5 +11,11 @@ sudo systemctl enable fail2ban
 ```
 nano /etc/fail2ban/jail.conf
 ```
-
+4. Restart
+```
+sudo systemctl restart fail2ban 
+```
+5. Check Status
+```
 fail2ban-client status sshd
+```
