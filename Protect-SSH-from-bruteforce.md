@@ -2,7 +2,7 @@ Sumber referensi
 
 [Cara installasi](https://www.simplified.guide/ssh/auto-block-failed-attempts)
 
-[Monitoring ](https://blog.swmansion.com/limiting-failed-ssh-login-attempts-with-fail2ban-7da15a2313b)
+
 
 1. Install aplikasi fail2band
 ```
@@ -21,6 +21,9 @@ nano /etc/fail2ban/jail.conf
 ```
 sudo systemctl restart fail2ban 
 ```
+
+[Monitoring Status](https://blog.swmansion.com/limiting-failed-ssh-login-attempts-with-fail2ban-7da15a2313b)
+
 5. Check Status
 ```
 fail2ban-client status sshd
