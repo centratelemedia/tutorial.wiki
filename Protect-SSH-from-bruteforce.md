@@ -19,3 +19,13 @@ sudo systemctl restart fail2ban
 ```
 fail2ban-client status sshd
 ```
+
+6. Check service yang sedang dimonitor oleh fail2band
+```
+fail2ban-client status
+```
+
+7. dalam hal ini kita ingin memonitor ssh
+```
+sudo fail2ban-client status sshd
+```
