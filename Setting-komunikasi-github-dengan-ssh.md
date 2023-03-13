@@ -1,0 +1,1 @@
+ssh-keygen -t ed25519 -C "centra.telemedia@gmail.com"
